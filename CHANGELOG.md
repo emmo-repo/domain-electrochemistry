@@ -5,6 +5,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning: Se
 
 ## [Unreleased]
 
+### Added
+- `EnergyDepthOfDischarge` (altLabel EnergyBasedDepthOfDischarge), the ratio of the electric energy discharged from an electrochemical device to a stated reference energy, typically its rated energy. It is the energy counterpart of `DepthOfDischarge`, which stays defined by capacity. Subclass of EMMO `RatioQuantity` and `ElectrochemicalQuantity`, like `DepthOfDischarge`; a comment notes that data sources sometimes use `NominalEnergy` as the reference. `DepthOfDischarge` gains an `rdfs:seeAlso` to the new class.
+
 ## [0.39.0] - 2026-10-12
 
 ### Added

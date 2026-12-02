@@ -2339,6 +2339,7 @@
         "EnergyDensity": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_4aa1b96e_44a0_4b1a_a0ac_723d0223d80b",
         "EnergyDensityOfStates": "https://w3id.org/emmo#EMMO_71a0d05d_4c29_4eae_aff1_fb34b8d36f96",
         "EnergyDensityOfStatesUnit": "https://w3id.org/emmo#EMMO_971c8cb1_156f_4a70_a72c_2d851d4d2b20",
+        "EnergyDepthOfDischarge": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_bfaf7429_5ce9_4f4a_9770_c316ee2a080f",
         "EnergyDispersiveXraySpectroscopy": "https://w3id.org/emmo/domain/characterisation-methodology/chameo#EnergyDispersiveXraySpectroscopy",
         "EnergyDistributionOfCrossSection": "https://w3id.org/emmo#EMMO_5d61057e_d7f1_43e4_98fa_ae04e0cb470a",
         "EnergyEfficiency": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_79198264_cdf5_4fc3_8bcf_e5140a52547a",
