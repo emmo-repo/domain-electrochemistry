@@ -856,6 +856,7 @@ emmo:EMMO_e6e7277a_1d40_4be5_a3a9_afd3da53d937 rdfs:subClassOf :electrochemistry
 :electrochemistry_1acab8af_9798_45df_a64b_a7030c57a4de rdf:type owl:Class ;
                                                        rdfs:subClassOf emmo:EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef ,
                                                                        :electrochemistry_aecc6094_c6a5_4a36_a825_8a497a2ae112 ;
+                                                       rdfs:seeAlso :electrochemistry_bfaf7429_5ce9_4f4a_9770_c316ee2a080f ;
                                                        skos:altLabel "DoD"@en ;
                                                        skos:prefLabel "DepthOfDischarge"@en ;
                                                        emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "the ratio of the discharged capacity to the rated capacity of an electrochemical device"@en ;
@@ -3972,6 +3973,20 @@ emmo:EMMO_e6e7277a_1d40_4be5_a3a9_afd3da53d937 rdfs:subClassOf :electrochemistry
                                                        emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "the electronic conductivity of the negative electrode"@en ;
                                                        :electrochemistry_0a5b99ee_995b_4899_a79b_925a4086da37 "['Parameterisation','Negative electrode','Conductivity [S.m-1]']"@en ;
                                                        :electrochemistry_1b718841_5d72_4071_bb71_fc4a754f5e30 "['negative_electrode','electronic_conductivity','value']"@en .
+
+
+###  https://w3id.org/emmo/domain/electrochemistry#electrochemistry_bfaf7429_5ce9_4f4a_9770_c316ee2a080f
+:electrochemistry_bfaf7429_5ce9_4f4a_9770_c316ee2a080f rdf:type owl:Class ;
+                                                       rdfs:subClassOf emmo:EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef ,
+                                                                       :electrochemistry_aecc6094_c6a5_4a36_a825_8a497a2ae112 ;
+                                                       rdfs:comment "DepthOfDischarge is the corresponding ratio of capacities (electric charges). The two ratios generally differ at the same point of discharge, because the voltage changes as the device discharges."@en ,
+                                                                    "The reference energy is typically the RatedEnergy. Some data sources use the NominalEnergy, a rounded designation value that can differ from RatedEnergy, so the reference energy should be stated with the value."@en ;
+                                                       rdfs:seeAlso :electrochemistry_19e27aa3_0970_43a6_86d3_e3cdd956134d ,
+                                                                    :electrochemistry_1acab8af_9798_45df_a64b_a7030c57a4de ,
+                                                                    :electrochemistry_da215d1a_196a_465f_9de8_89f6fbb76982 ;
+                                                       skos:altLabel "EnergyBasedDepthOfDischarge"@en ;
+                                                       skos:prefLabel "EnergyDepthOfDischarge"@en ;
+                                                       emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "the ratio of the electric energy discharged from an electrochemical device to a stated reference energy, typically its rated energy"@en .
 
 
 ###  https://w3id.org/emmo/domain/electrochemistry#electrochemistry_bfe553c2_a63e_49b6_a209_0855dfc39724
