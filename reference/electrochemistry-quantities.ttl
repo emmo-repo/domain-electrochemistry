@@ -1290,7 +1290,7 @@ emmo:EMMO_e6e7277a_1d40_4be5_a3a9_afd3da53d937 rdfs:subClassOf :electrochemistry
                                                                          owl:hasValue "T-1 L0 M0 I0 Θ0 N0 J0"
                                                                        ] ;
                                                        skos:prefLabel "PRateUnit"@en ;
-                                                       emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "the class of units for describing the C-Rate in electrochemistry and related domains"@en .
+                                                       emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "the class of units for describing the P-Rate in electrochemistry and related domains"@en .
 
 
 ###  https://w3id.org/emmo/domain/electrochemistry#electrochemistry_2f0b8724_290a_4c52_839b_927948ef8855
@@ -3169,7 +3169,11 @@ emmo:EMMO_e6e7277a_1d40_4be5_a3a9_afd3da53d937 rdfs:subClassOf :electrochemistry
 
 ###  https://w3id.org/emmo/domain/electrochemistry#electrochemistry_917660a7_2d98_4564_9ce7_6b5d1087de2c
 :electrochemistry_917660a7_2d98_4564_9ce7_6b5d1087de2c rdf:type owl:Class ;
-                                                       rdfs:subClassOf emmo:EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef ;
+                                                       rdfs:subClassOf :electrochemistry_aecc6094_c6a5_4a36_a825_8a497a2ae112 ,
+                                                                       [ rdf:type owl:Restriction ;
+                                                                         owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
+                                                                         owl:someValuesFrom :electrochemistry_2e9ccb34_6da6_4715_89ba_90913f436b41
+                                                                       ] ;
                                                        skos:note "commonly written as the P/E ratio in cell and pack engineering; no formal definition exists in IEC or IUPAC vocabularies"@en ;
                                                        skos:prefLabel "PowerToEnergyRatio"@en ;
                                                        emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "the ratio of the power that a cell can deliver to its energy content under stated conditions, characterising the balance between power capability and energy capacity of a cell design"@en .
@@ -4062,8 +4066,11 @@ emmo:EMMO_e6e7277a_1d40_4be5_a3a9_afd3da53d937 rdfs:subClassOf :electrochemistry
 
 ###  https://w3id.org/emmo/domain/electrochemistry#electrochemistry_c4120ce7_f1ff_4917_b59e_002454a65040
 :electrochemistry_c4120ce7_f1ff_4917_b59e_002454a65040 rdf:type owl:Class ;
-                                                       rdfs:subClassOf emmo:EMMO_faab3f84_e475_4a46_af9c_7d249f0b9aef ,
-                                                                       :electrochemistry_aecc6094_c6a5_4a36_a825_8a497a2ae112 ;
+                                                       rdfs:subClassOf :electrochemistry_aecc6094_c6a5_4a36_a825_8a497a2ae112 ,
+                                                                       [ rdf:type owl:Restriction ;
+                                                                         owl:onProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 ;
+                                                                         owl:someValuesFrom :electrochemistry_2e9ccb34_6da6_4715_89ba_90913f436b41
+                                                                       ] ;
                                                        skos:prefLabel "PRate"@en ;
                                                        emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "an indicator of the electric power at which an electrochemical device is operated"@en .
 
