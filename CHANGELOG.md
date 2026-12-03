@@ -5,6 +5,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning: Se
 
 ## [Unreleased]
 
+### Fixed
+- `PRate` is no longer a subclass of EMMO `RatioQuantity`: as an `ISQDimensionlessQuantity` it required a `DimensionlessUnit`, which conflicted with its unit `WattPerWattHour` (a `PRateUnit`, dimension T-1). It is now restricted to `hasMeasurementUnit some PRateUnit`, as `CRate` is to `CRateUnit`; `ChargingPRate` and `DischargingPRate` inherit the change. The `PRateUnit` elucidation said C-Rate; it now says P-Rate. **Migration:** data that gave a `PRate` a dimensionless unit should use `WattPerWattHour`; the three classes are no longer inferred as `RatioQuantity` or `ISQDimensionlessQuantity`, so queries that select them through those classes need updating.
+
 ## [0.39.0] - 2026-10-12
 
 ### Added
